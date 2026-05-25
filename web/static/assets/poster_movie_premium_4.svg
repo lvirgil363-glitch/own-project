@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b132b"/>
+      <stop offset=".52" stop-color="#1c7293"/>
+      <stop offset="1" stop-color="#7ddf64"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#f2f3d9" stop-opacity=".85"/>
+      <stop offset=".36" stop-color="#7ddf64" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#0b132b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+    <pattern id="grain" width="64" height="64" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="11" r="1.5" fill="#fff" opacity=".16"/>
+      <circle cx="42" cy="20" r="1" fill="#fff" opacity=".11"/>
+      <circle cx="24" cy="50" r="1.2" fill="#fff" opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="700" fill="url(#bg)"/>
+  <rect width="500" height="700" fill="url(#glow)"/>
+  <rect width="500" height="700" fill="url(#grain)" opacity=".75"/>
+  <path d="M-20 454 C90 314 156 532 278 383 S430 404 530 294" fill="none" stroke="#f2f3d9" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M-20 482 C130 417 210 546 530 398" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle cx="232" cy="289" r="99" fill="#f2f3d9" opacity=".14" filter="url(#soft)"/>
+  <circle cx="279" cy="357" r="82" fill="#7ddf64" opacity=".20" filter="url(#soft)"/>
+  <g transform="translate(250 310)">
+    <circle r="102" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.22)" stroke-width="2"/>
+    <text x="0" y="28" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="900" fill="#fff" opacity=".88">◆</text>
+  </g>
+  <rect x="34" y="520" width="432" height="118" rx="26" fill="rgba(4,8,18,.42)" stroke="rgba(255,255,255,.15)"/>
+  <text x="58" y="568" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="950" fill="#fff">MOVIE</text>
+  <text x="58" y="606" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#f2f3d9" opacity=".95">RECOMOVIE VISUAL 04</text>
+  <rect x="0" y="0" width="500" height="700" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="2"/>
+</svg>
